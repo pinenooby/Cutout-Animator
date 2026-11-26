@@ -1,0 +1,52 @@
+{
+  "name": "cutout-animator",
+  "productName": "Cutout Animator",
+  "version": "22.0.0",
+  "description": "Rig, cut and animate cutout characters. Desktop version of Cutout Animator P-22.",
+  "main": "main.js",
+  "author": "Cutout Animator",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:mac": "electron-builder --mac",
+    "dist:linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.cutoutanimator.app",
+    "productName": "Cutout Animator",
+    "files": ["main.js", "app/**/*", "package.json"],
+    "directories": { "buildResources": "build", "output": "dist" },
+    "win": {
+      "icon": "build/icon.png",
+      "target": ["nsis", "portable"]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Cutout-Animator-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "Cutout-Animator-Portable-${version}.${ext}"
+    },
+    "mac": {
+      "icon": "build/icon.png",
+      "category": "public.app-category.graphics-design",
+      "identity": null,
+      "target": ["dmg"],
+      "artifactName": "Cutout-Animator-${version}-${arch}.${ext}"
+    },
+    "linux": {
+      "icon": "build/icon.png",
+      "category": "Graphics",
+      "target": ["AppImage"],
+      "artifactName": "Cutout-Animator-${version}.${ext}"
+    }
+  }
+}

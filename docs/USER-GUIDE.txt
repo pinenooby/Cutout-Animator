@@ -1,0 +1,193 @@
+Cutout Animator - Prototype 13 (P-9, web version)
+
+Open index.html in a modern browser (Chrome, Edge or Firefox). No install or internet needed.
+
+STUDIO             Rig and cut in any order.
+                   1. Skeleton: load a skeleton (four-legged, bird, fish, snake) or draw your own.
+                      Every bone starts exactly where you press: on either end of a bone, anywhere along a bone, or in empty space.
+                      Blue joint bones turn at their start. Green fixed bones are rigid.
+                   2. Picture: open any picture. Pick a bone, then paint the part with Keep +
+                      or Smart Keep and press Finish cut. Polish with Magic Pen (scribble over a part: it cuts the
+                      similar colour), Pen or Lasso.
+                   3. Back on Skeleton: drag, resize, turn, flip or duplicate each part to place it.
+                   Save, then press Animate on the Saved Characters page. "Edit rig" reopens it.
+                   Bones with no picture are invisible joints.
+SAVED CHARACTERS   Animate, edit, rename, copy, export, import or delete characters.
+ANIMATION STUDIO   Pose the pieces, build frames, press Play. Changes save automatically.
+                   "+ Add character" puts another saved character in the scene.
+TWEENING           Pose two frames, then "Tween to next" or "Tween all frames".
+FRAME AND VIDEO    Pick a frame size, then "Export MP4" (Chrome or Edge recommended).
+                   "Upload video" shows a video behind your characters as a guide.
+
+Saved characters live in this browser on this computer. Use Export for backups.
+Ready-made motions need pieces named: head, body, left arm, right arm, left leg, right leg.
+Older characters made with the old Cut/Assemble steps still open through "Edit pieces".
+
+P-8 CHANGES (cutout made simple)
+- Skeleton: "Person" is now the first ready-made rig (head, arms, hands, legs, feet). Just press Load skeleton.
+- Picture: pick a bone in "Cut parts for this bone", click a region. The piece goes onto that bone by itself.
+  Cut a second piece for the same bone (closed hand): it becomes Form 2 of that bone, centred on the first one.
+  In Skeleton > Pictures, "This picture is..." changes which form a picture belongs to.
+- Animation Studio: pick the piece, then "Form" switches it (Normal / Form 2...). Each frame remembers its form.
+
+LATEST
+- Skeleton: "+ Add bone at end of selected" adds a connected bone in one click. Dragging a new bone now snaps to the end of the nearest (or selected) bone.
+- Picture: new "Cut parts" list. Every cut shows there with a bone dropdown (attaches the part), a form dropdown and Delete.
+  "Cut parts for this bone" can be set to (none) so you cut first and attach later from the list.
+
+ZOOM AND PENS
+- Zoom: mouse wheel, two-finger pinch, the Zoom buttons (+ / - / Fit) or the Hand tool (drag to move the view). Works in Picture and in Skeleton.
+- Keep + : the green area is the part you keep (positive). Only what you paint is marked.
+- Erase - : removes green (negative). Only what you paint is changed. Right-click = undo.
+- Polish : drag along an edge. It snaps the edge to the colour boundary, trims fringes and fills small gaps.
+- Then press Finish cut. "Undo pen" steps back, "Clear" drops the green area.
+
+P-9 CHANGES
+- You can cut a picture without making a skeleton first. Pieces wait in the Cut parts list until you pick a bone.
+- Picture: everything starts NEGATIVE (not kept). Paint with Keep + and it turns
+  POSITIVE (green). Erase - sends it back to negative. Finish cut turns the green area into a part, then it is all negative again.
+- Keep + is the first tool and is a plain round brush. Paint to make things positive. Erase - is a plain round eraser.
+- Switching tools no longer throws away the green area.
+
+- Smart Keep and Smart Erase tools. They paint and erase like Keep + and Erase -, only under the pen. They work on the
+  picture's own pixels: the colour under the CENTRE of the pen decides what is kept or erased (only that colour, never
+  across an edge), and the blurry edge pixels and dark outline next to it come along. "Colour match" sets how strict they are.
+- Regions are gone from the screen: no Regions tool, no Regions panel, no coloured overlay. You only see your picture
+  (green where you have kept something). Nothing is split into regions any more.
+
+P-9 SMART PEN UPDATE
+- Smart Keep / Smart Erase now work pixel by pixel. The pen follows the colour under its centre when you start the stroke,
+  spreads only through touching pixels inside the circle, and stops exactly on the edge. Blurry edge pixels are measured:
+  more than half the pen colour goes with it, otherwise it stays with the neighbour. No fringe, no guessed outline.
+  Keep the centre of the pen on the colour you want. Do a dark outline as its own stroke.
+- The automatic colour regions (region overlay, Auto cut, region picking) are removed.
+- Hold the right mouse button and drag to move the picture. A quick right-click (no drag) still undoes.
+- Skeleton: bones can start anywhere (either end of a bone, the middle of a bone, or free space). New button "Add bone at start of selected" grows the other end. Move joints can now move the start of free-standing bones too.
+- Icons added to the cutting tools, skeleton tools and main buttons, plus a browser-tab icon.
+- Skeleton: Copy bone / Paste bone (Ctrl+C, Ctrl+V). Copy takes the selected bone and everything hanging off it. "Paste at end of selected" attaches the copy to the tip of the selected bone.
+- Skeleton: the selected bone shows its Length (px) and Rotation (degrees; 0 = pointing right, clockwise is positive) in the panel and on the canvas. Type a number or use the sliders to set them. Changing length slides the tip and carries the bones on it; changing rotation turns the bone and everything hanging off it. Buttons: -15, +15 and Snap 15.
+- Picture: new Finish pen tool. Click a green (kept) area and the whole connected green area becomes a part at once. Green areas that do not touch it are left alone and stay green. A click that just misses green picks the nearest green.
+- Parts as cards: every cut part shows in the side panel as a card with its picture, a label you can rename, where it is attached, and Delete. This is on both the Picture and Skeleton screens.
+- Attach by clicking: on Skeleton, select a bone on the map, then click a part card. The part goes onto that bone, sized to it, and the Adjust image tool turns on.
+- Adjust image tool (was Move pictures): click a part or its card. Drag the image to move it, the square corners to resize, the round knob to turn (Shift snaps to 15 degrees). "Fit to bone" resets its size and place on the bone. "Turn to bone" lines its long side up with the bone.
+
+P-10 CHANGES
+- Skeleton: new "Select part" tool (first one). Click the long part of a bone, not its end points, to select it.
+- Skeleton: two copy buttons. "Copy a segment" takes only the selected bone. "Copy segment and children" also takes everything hanging off it.
+- Cut parts are no longer placed on the map. They wait as cards in the panel. Select a bone, then click a card: the part appears on that bone, fitted and turned along it.
+- Adjust image: side squares stretch a part one way, corner squares resize it. New Stretch slider. Stretch is kept when you save and in the animation.
+
+P-11 CHANGES
+- Picture: your Rigture drawing (head, body, arms, legs, hands, feet) opens by itself every time the Picture: cut parts screen has no picture. Open picture... still loads your own, and "Start over" brings the template back.
+
+P-12 CHANGES
+- Skeleton screen: the Parts panel now sits straight under the Skeleton panel. Bones, joints and accessories are all called constraints.
+- Parts: pick a constraint, click a card to put the part on it. Click the same card with another constraint selected and it puts a copy there (the original stays). Use Flip for the other side.
+- New constraint type: Accessory (purple). It turns on its own like a joint. Click its + (Select part tool), or use "Add image to this accessory...", to add a picture to it.
+- Transformations: each constraint can have up to four looks (default names Default, Left look, Right look, Form 4). Rename them in the Transformations panel. In Parts, "This picture is the transformation..." says which look a picture belongs to.
+- Loadouts: a loadout picks a transformation for every constraint. Make and edit them in the Loadouts panel (Default, Left look and Right look are made for you). In the Animation Studio, choose a loadout and press "Apply to this frame" or "Apply to all frames" to switch the whole character at once. Loadouts are saved with the character.
+
+P-13 CHANGES
+- Accessory is now a point stuck to a segment, not a bone. It can sit anywhere around the segment (eyes, mouth, a hat...) and moves and turns with it. It has no length.
+- Place one: pick Accessory under the bone types, then click on the map (it sticks to the selected or nearest segment), or press "Add accessory on selected segment".
+- Drag the purple diamond (Select part or Move joints tool) to put it anywhere. Its picture and all its transformations move with it. A dashed line shows which segment it belongs to.
+- Click an empty accessory to add its picture. Dragging its picture in Adjust image moves the whole accessory too.
+- In the Animation Studio an accessory is its own piece, so it can be turned and moved on its own and can use transformations (for example eye looking left or right).
+
+P-14 CHANGES (Animation Studio)
+- Zoom the frame to edit small details: mouse wheel, two-finger pinch, the + / - / Fit buttons on the stage, or the Hand button (drag to move the view; middle mouse button also moves it).
+  This only changes what you see while editing. The export and the Frame size / Character size sliders are not affected.
+- New "Layers and look" panel: 
+  Layers: every piece is listed front first. Click a name to pick it, use the arrows (or To back / Back 1 / Forward 1 / To front) to change its layer.
+  Show / hide: the tick next to each piece. Hiding a piece does not hide the pieces attached to it.
+  Opacity: slider for the selected piece (0 to 100 percent).
+  Transformation: the look of the selected piece (Default, Left look...). Use the Loadout box in "Pose the pieces" to switch the whole character.
+  "Apply to every frame" makes the change in all frames; otherwise it changes only the current frame. Opacity is tweened between frames; layer, show/hide and transformation switch at the halfway point.
+- Layers, visibility, opacity and transformations are saved with the animation, exported and used in MP4.
+
+P-15 CHANGES (Animation Studio)
+- New Stretch tool (next to Move piece). Drag a piece to make it longer or shorter along its bone. The picture stretches with it, and the pieces attached
+  further along are carried out or pulled in. A "Stretch" slider in Layers and look does the same by number. Stretch is per frame, is tweened between frames,
+  can be applied to every frame, is cleared by Reset piece, and is saved, exported and used in MP4. Characters saved before P-15 guess the bone direction
+  from the picture and the pieces attached to it. Press Save again in the Skeleton screen to store the exact bone direction.
+- Ragdoll now has a Weight slider. Light is snappy and settles quickly. Heavy follows your pointer slowly and keeps swinging and drifting longer.
+  The middle (50) is the old behaviour.
+
+P-16 CHANGES (Animation Studio)
+- Return limbs (Characters panel): select a character (click one of its pieces or its name), press Return limbs and every limb of that character goes back
+  to its default place in this frame (angle, slide and stretch are cleared). "Return limbs (all frames)" does it in every frame. The body keeps its place. Undo brings it back.
+- Ragdoll no longer snaps: limbs you moved by hand (Move piece) or stretched stay where they are when ragdoll starts, and the grab now follows your mouse smoothly.
+- Weight now means how much the ragdoll resists the mouse. Light follows closely. Heavy lags behind your pointer and is hard to pull. 50 is the normal setting.
+
+P-17 CHANGES
+- Ragdoll Weight is much stronger. The slider now covers a far bigger range, and a heavy ragdoll has a speed limit: at 100 it crawls after your pointer
+  however fast you pull, at 75 it is clearly sluggish, 50 is normal, near 0 it follows instantly.
+
+P-18 CHANGES
+- Animation Studio: left-click and drag on empty space now moves the view (the map) in every tool, so it never moves the scene by accident.
+  The scene only moves with right-drag, or with the Move all tool when you press on a piece. Wheel and pinch still zoom.
+
+P-19 CHANGES (two studios)
+- There are now two rig studios at the top: "Simple Rig Studio" and "Complex Rig Studio". They never share their work, so editing a
+  stickman no longer clashes with a complex rig.
+  Simple Rig Studio  = the stickman way: 1. Cut pieces from a picture, 2. Assemble (set the red joint dot and what each piece is attached to), Save.
+  Complex Rig Studio = skeleton, parts, constraints, accessories, transformations and loadouts.
+- Saved Characters: a stickman-style character shows "Edit in Simple Studio". A complex one shows "Edit in Complex Studio".
+  The old "Edit pieces" button on complex characters (which turned off rig editing) is gone. The "3. Rig" button in the Simple Studio is gone too.
+- Complex Rig Studio > Skeleton list: new first choice "Rigture drawing (ready-made complex rig, pictures attached)". Press Load skeleton and your
+  drawing is a complex rig: Person skeleton (body, spine, head, shoulders, arms, hands, hips, legs, feet) with the 10 drawn parts on their bones.
+  Press Save character. Rigture-complex.cutchar.json is the same character ready to import on the Saved Characters page.
+
+P-20 CHANGES
+- Saved Characters: "Rigture (complex rig)" is added by itself the first time you open this version (once; if you delete it, it stays deleted).
+  Edit in Complex Studio opens it. Rigture-complex.cutchar.json is still there for importing elsewhere.
+- Animation Studio: new "Background image..." (and "Remove image") under Frame size. The picture fills the frame (cropped to fit), shows on the stage and
+  in the MP4, and is saved with the animation.
+- Animation Studio: hold the RIGHT mouse button and drag to move the scene box (the frame) over the scene. The panel still sets its size, zoom and position by number.
+  The Move all tool still moves the characters themselves. Left-drag on empty space still moves the view.
+- Simple Rig Studio: new Transformations and Loadouts panels.
+  Transformations: select a piece, choose "another look of: ..." for it and pick which look (2 to 4). Put it where it should sit; its joint dot is lined up with the
+  other piece's. Name each look in the boxes. Loadouts: pick a look for every piece at once (Default, Left look and Right look are made for you).
+  In the Animation Studio the same Loadout box and Form list work for simple characters. Saved and exported with the character.
+
+P-21 CHANGES
+Simple Rig Studio (Assemble step)
+- New Weld tool. Drag a piece onto the piece it hangs from and let go: it joins there and that piece becomes its parent
+  (grab it by its red dot to keep the joint, or anywhere else to make that spot the new joint). Or click the piece, then click the
+  other piece where they meet. Pieces hanging from it (a hand on an arm) come along. Esc cancels.
+- "Weld selected to its parent" and "Weld all pieces" put every red joint dot onto its parent (the stickman arms were floating next to the body).
+  Green ring = connected, orange ring = gap, dashed line = parent. Saving offers to weld loose pieces first.
+- Ragdoll keeps joints tighter: more solver passes, and joints get the last word each step.
+- New Rotate piece tool (drag around the red dot, Shift snaps to 15 degrees) and a Turn slider / number box / -15 / +15 / Snap / Reset.
+  The picture is re-made from the original each time, so it never blurs. Saved with the character.
+- New Reference panel: Stickman or your own picture, faint behind the pieces. Not saved with the character.
+Animation Studio
+- New Save animation (Ctrl+S) and Open animation... under the frames: a .json file with every frame, speed, scene, characters, background and reference.
+  It also saves in this browser as before.
+- New Reference panel: Stickman (drawn the size of your character) or your own picture, with a Strength slider. A guide only: never exported.
+- Frame bar: + Copy, + Blank and Delete buttons next to the play controls, and small + / x buttons on the selected frame in the strip.
+
+P-22 CHANGES (Animation Studio)
+- New tools Fix limb and Unfix limb (in the tool list, next to Ragdoll). Fix limb: click a limb and that spot is pinned to the ground.
+  In Ragdoll the limb stays on its pin and can only swing round it, and the rest of the character hangs from it, like a pin or a chain.
+  A blue cross marks each pin. Unfix limb: click a fixed limb to free it. "Unfix all limbs" frees everything. Pins are saved with the animation.
+- New button "Save limb lengths into character" (Characters panel). Make limbs shorter or longer with the Stretch tool in the current frame,
+  press it, and those lengths become the character's normal size and are saved into Saved Characters (the card shows it too).
+  All your frames keep looking the same. For a complex rig (like Rigture) the Complex Studio still has the old bone lengths.
+
+RIGHT-CLICK CIRCLE MENU (Animation Studio)
+- Right-click a piece (no drag) and a ring of circles appears at that spot. The orange top circle is Pin. Press it and the limb is pinned exactly where you right-clicked.
+- In Ragdoll, a pinned limb cannot move away from its pin but can still turn round it, like a paper pinned to a board. The rest of the character hangs from it.
+- Right-click a pinned limb and the same circle says Unpin.
+- The other circles switch tool: Rotate, Move, Ragdoll, IK drag, Stretch. Click outside or press Esc to close the menu.
+- Right-click on empty space shows the circles with Pin greyed out. Right-DRAG still moves the scene box, as before.
+
+TWEENING FIX (Flow)
+- New easing "Flow (keeps moving through frames)" is now the default. The old "Ease in and out" slowed every gap to a stop at both ends, so the figure stopped on each frame. Flow also looks at the frame before and the frame after, so the speed arriving at a frame is the speed leaving it. It only slows where the motion truly turns round, and it never overshoots a frame. Angles still take the short way round.
+- It is used by Smooth playback, Tween to next, Tween all frames and Export MP4. The old easings are still in the list.
+- Smooth playback is now ON by default for a new session, so frames glide into each other. Turn it off to see plain frames. Saved animations keep the easing and Smooth playback setting they were saved with.
+
+ICON AND MOUSE RING
+- The app icon (window, installer, browser tab, and the little logo at the left of the tabs) is now your drawing.
+- A ring is drawn around the mouse pointer so you can always see where it is: black with a white edge, so it shows on light and dark. It shrinks and turns orange while a button is held. The "Mouse ring" button at the right end of the tab bar turns it on or off, and remembers the choice.
+- Animations saved before this update are switched to Flow and Smooth playback when you open them (they used "Ease in and out" with no smooth playback, which is what made them stop on every frame). A deliberately chosen easing such as Overshoot or Bounce is kept. From now on a saved animation keeps exactly the settings you chose.
