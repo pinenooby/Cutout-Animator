@@ -449,3 +449,50 @@ P-58 CHANGES (Paint section: Smudge)
   A frame with no smudge counts as the straight shape, so a bend can grow from nothing.
 - "Clear this object's smudge" clears it in this frame. "Clear it in every frame" clears it everywhere.
 - Smudge is saved with the animation, is part of Undo, and is included in exports.
+
+
+P-59 CHANGES (Complex Rig Studio: new Transformations)
+- The Transformations box now works like this. Pick a constraint (bone) on the map: its list shows "Prime Transformation" (the first picture on it) and any Transformation 2, 3 or 4.
+- "Create new transformation +" adds "Transformation 2: Null". The Prime picture turns 50% see-through and the other transformations are hidden.
+- Click a cutout card in Parts: a box asks Set "Right face" Cutout as Transformation 2? Press Yes (or "Nah, nvm" to cancel). The cutout lands on the same joint and the same place as the Prime one. Move, resize and turn it to line it up with the faded Prime picture.
+- Only the transformation you are working on is drawn on the map. Click a row to switch. Click Prime to see Prime alone.
+- Name box renames the selected transformation. "Remove this transformation" sends its cutout back to Parts.
+- A second picture put on the same bone is now another layer of the Prime look. It no longer turns into "Form 2" by itself. Use Create new transformation for that.
+- The old "This picture is the transformation..." drop-down is hidden. Loadouts and the Animation Studio use the same transformations as before, so saved characters still work.
+
+P-60 CHANGES (Simple Rig Studio: new Transformations)
+- The Transformations box in the Simple Rig Studio (Assemble) now has the same list as the Complex Rig one: Prime Transformation, Transformation 2 to 4, and "Create new transformation +".
+- Click a piece, press Create: "Transformation 2: Null" appears, the Prime piece goes 50% see-through and the other transformations are hidden. Click the piece that should be Transformation 2 (on the stage or in the Pieces list) and answer the box: Set "Right Face" Cutout as Transformation 2? Yes / Nah, nvm.
+- The new transformation keeps where it is: move it until it lines up with the faded Prime one. It always shares the joint dot of the Prime one, also while you move either piece.
+- Click a row to see only that transformation. Name box and "Remove this transformation" work on the selected row.
+- The old "Selected piece is... as look 2" drop-downs and four name boxes are gone. Saved characters, loadouts and the Animation Studio work as before.
+
+P-61 CHANGES (new Loadouts, in the Simple Rig, Complex Rig and Properties panel)
+- Loadouts are now a list: "Loadout 1: Name" with a SET button on each row, and "Create New Loadout +" under it.
+- Set every piece (or constraint) to the transformation you want, using the Transformations list. Press "Create New Loadout +": a new loadout is made from how everything looks now. Rename it in the name box.
+- Click a loadout to see it on the stage (every piece switches to its transformation).
+- SET asks: Set these transformation under "Right look"? Yes stores the current looks of all pieces in that loadout.
+- Pieces now keep the transformation you gave them, so you can set up each one by hand. Only the piece you are lining up is shown with a faded Prime picture.
+- New characters start with one loadout, "Default". Old characters keep theirs.
+- Animation Studio: the Properties panel always shows "Character loadout" (whichever limb is selected, even none). Pick a loadout and press This frame or Every frame to change the whole character.
+- The old "Set every piece to" and per-piece loadout rows are gone.
+
+P-62: in the Properties panel, Character loadout now sits right under Object transformation (above Material).
+
+P-69 CHANGES (Background Studio)
+- New tab: Background Studio. Upload pictures (button, or drag them onto the stage). Every picture is kept in My backgrounds on your computer, with a name you can change.
+- The stage shows your animation's frame as a bright box (same size as the Animation Studio's frame), so you see exactly what the background will look like behind the characters.
+  Drag the picture to move it, use the mouse wheel or the Size slider to resize it. The faint part outside the box is not shown in the animation.
+- "Use in the Animation Studio" sets it as the background with the position and size you chose. "Delete this background" removes it from the library (animations that already use it keep their copy).
+- In the Animation Studio, Scene > "From my backgrounds..." picks any saved background in one click, and the "Background Studio" button next to it opens the studio.
+- Backgrounds are shrunk to at most 1920 pixels on the long side so animations stay small. The library holds up to 60 pictures.
+
+P-70 CHANGES (Background Studio)
+- Combine pictures into ONE background: "Combine pictures into one scene..." takes several pictures at once and lays them side by side. In the Scene box you can Add pictures (to the right, or on top of each other), Add from my backgrounds, change the scene size, bring pictures forward or send them back, and change a picture's size, turn, opacity, flip or copy it. Drag a picture on the stage to move it, mouse wheel to resize it. The dashed orange box shows where the animation frame sits on the scene. The finished scene is one picture, so it works everywhere a background works. "Place in the frame" is the old view for moving and sizing the finished scene behind the frame. A scene can hold 16 pictures and be up to 4000 x 4000.
+- Cutout Studio (button in the Scene box, for the selected picture): Erase, Bring back, Magic wand (remove a colour area, or keep only that area, with a colour range and an Everywhere option), Lasso (keep inside = cut an object out, or remove inside), Undo, Reset, and Fill removed area (paints the empty parts with colours from around them). "Replace the picture" puts the result back in the scene; "New picture from cutout" keeps the original and puts the cutout on top as a new picture, exactly where it was, so you can move it.
+- Any single picture can be opened in the Cutout Studio or have pictures added to it: it simply becomes a scene with one picture.
+
+P-71 CHANGES (Animation Studio, Scene)
+- New "Background layers" box under Scene. Layer 1 is the Background image (it never moves). "+ Add new layer" (from My backgrounds, or from a file) adds layer 2, 3, ... up to 6. Every layer has its own Scroll speed (0% = never moves, 20% = barely moves, 100% = moves as much as the scroll), Fit (full width on the bottom / middle / top edge, or cover the whole frame), Repeat sideways, Size, Left and right, Up and down, Opacity, Hide/Show, name, and Move to front / back. Mountains and floors work best as cutouts (Background Studio > Cutout Studio) so there is empty space above them.
+- Scroll the layers: every frame has a scroll position (left and right, up and down) and the layers glide between frames like the rest of the animation. Characters do not move with the scroll, so a walking character stays in the frame while the world slides past. "Spread over all frames" makes the scroll steady from the first frame to the last. In a Loop animation the scroll carries on round the end of the loop, so with Repeat sideways the layers can scroll forever.
+- Layers and scroll are saved with the animation and drawn in the exported video.
